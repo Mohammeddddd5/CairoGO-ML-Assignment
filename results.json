@@ -1,7 +1,7 @@
 {
   "team_id": "20230365",
   "version": 15,
-  "self_reported_holdout_recall": 0.671134,
+  "self_reported_holdout_recall": 0.682474,
   "join": {
     "unmatched_before": 0.087674,
     "unmatched_after": 0.0,
@@ -45,10 +45,10 @@
       "cost": 0.3198
     },
     "hgb": {
-      "auc": 0.9575,
-      "recall_at_15": 0.6804,
+      "auc": 0.9577,
+      "recall_at_15": 0.6825,
       "brier": 0.0586,
-      "cost": 0.1713
+      "cost": 0.1736
     },
     "knn_fixed": {
       "k": 25,
@@ -64,8 +64,8 @@
       "cost": 0.4056
     },
     "nn": {
-      "auc": 0.9314,
-      "recall_at_15": 0.6206,
+      "auc": 0.928,
+      "recall_at_15": 0.6113,
       "hidden_layers": [
         64,
         32,
@@ -145,8 +145,8 @@
     }
   ],
   "nn_scaling": {
-    "auc_scaled": 0.9314,
-    "auc_unscaled": 0.9145
+    "auc_scaled": 0.928,
+    "auc_unscaled": 0.9113
   },
   "nn_decision": "do_not_deploy",
   "segmentation": {
